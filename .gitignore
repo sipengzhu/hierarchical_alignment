@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+s1_alignment/
+s2_coupling/
+s3_net_alignment/
+s4_lmm/
+s5_dbs/
